@@ -5,13 +5,15 @@ ab://ander/milestones
 
 > MS1: Products and Combinations (15% done)
 
-> MS2: Stock Movements (without a document)
+> MS2: Stock Movements without a document
 
-> MS3: Customers, Invoices and Payments
+> MS3: Customers, Customer Invoices and Payments
 
-> MS4: WooCommerce connect
+> MS4: WooCommerce connect, **MVP ready**
 
-> MS5: Quotes
+> MS5: Quotes, Customer Orders and Shipping Slips 
+
+> MS6: Suppliers, Purchase Orders, Purchase Shipping Slips, Purchase Invoices and Payments
 
 Curated by **Lara Billander**
 
