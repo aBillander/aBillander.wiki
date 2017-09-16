@@ -15,6 +15,6 @@ ab://ander/milestones
 
 > MS6: Suppliers, Purchase Orders, Purchase Shipping Slips, Purchase Invoices and Payments
 
-Curated by **Lara Billander**
+Curated by **Lara Billander** (@aBillander)
 
 END of LINE
