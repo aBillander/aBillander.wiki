@@ -1,9 +1,9 @@
 
 ab://ander/milestones
 
-> MS0: Layout, Authentication and Application wire-frame (80% done)
+> MS0: Layout, Authentication and Application wire-frame (85% done)
 
-> MS1: Products and Combinations (15% done)
+> MS1: Products and Combinations (20% done)
 
 > MS2: Stock Movements without a document
 
